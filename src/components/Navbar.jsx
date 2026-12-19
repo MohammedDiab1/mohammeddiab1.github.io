@@ -33,7 +33,6 @@ const Navbar = () => {
     { name: 'Code', to: 'code' },
     { name: 'Videos', to: 'videos' },
     { name: 'Talks', to: 'talks' },
-    { name: 'Contact', to: 'contact' },
   ];
 
   return (
@@ -97,6 +96,17 @@ const Navbar = () => {
             <a href="https://scholar.google.com/citations?user=73pGUVsAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
               Publications
             </a>
+          </li>
+          <li className="nav-item">
+            {isHome ? (
+              <ScrollLink to="contact" smooth={true} duration={500} offset={-80} onClick={() => setIsOpen(false)}>
+                Contact
+              </ScrollLink>
+            ) : (
+              <RouterLink to="/#contact" onClick={() => setIsOpen(false)}>
+                Contact
+              </RouterLink>
+            )}
           </li>
         </ul>
       </div>
