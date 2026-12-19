@@ -63,17 +63,23 @@ const Contact = () => {
                         <input type="hidden" name="_subject" value="New submission from your website!" />
                         <input type="hidden" name="_captcha" value="false" />
 
+                        <h3 className="form-title">Send me a message</h3>
+                        <p className="form-note">
+                            Fill in your own details below. Your message is delivered to my inbox
+                            (m.diab.phd@gmail.com) and I will reply to the email address you give.
+                        </p>
+
                         <div className="form-group">
-                            <label htmlFor="name">Name</label>
-                            <input type="text" id="name" name="name" placeholder="Your Name" required />
+                            <label htmlFor="name">Your name</label>
+                            <input type="text" id="name" name="name" placeholder="e.g. Jane Smith" autoComplete="name" required />
                         </div>
                         <div className="form-group">
-                            <label htmlFor="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="Your Email" required />
+                            <label htmlFor="email">Your email address (so I can reply)</label>
+                            <input type="email" id="email" name="email" placeholder="e.g. jane@example.com" autoComplete="email" required />
                         </div>
                         <div className="form-group">
-                            <label htmlFor="message">Message</label>
-                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                            <label htmlFor="message">Your message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="What would you like to talk about?" required></textarea>
                         </div>
                         <button type="submit" className="btn btn-primary submit-btn">Send Message</button>
                     </motion.form>
