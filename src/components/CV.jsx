@@ -215,6 +215,15 @@ const CV = () => {
                     <h3>Professional Activities</h3>
                     <div className="cv-item">
                         <div className="cv-item-header">
+                            <h4>Workshop Co-organiser</h4>
+                        </div>
+                        <h5 className="cv-org">RobOntics — Workshop Series on Ontologies for Autonomous Robotics</h5>
+                        <ul>
+                            <li>Co-organising the international RobOntics workshop series, which brings together the robotics and ontology communities.</li>
+                        </ul>
+                    </div>
+                    <div className="cv-item">
+                        <div className="cv-item-header">
                             <h4>Open Source Product Manager / Member</h4>
                             <span className="cv-date">Jan 2018 - Present</span>
                         </div>

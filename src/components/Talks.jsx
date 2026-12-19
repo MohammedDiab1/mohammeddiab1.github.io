@@ -14,7 +14,7 @@ const Talks = () => (
                 viewport={{ once: true }}
                 transition={{ duration: 0.5 }}
             >
-                Talks &amp; Presentations
+                Talks &amp; Workshops
             </motion.h2>
 
             <div className="talks-list">

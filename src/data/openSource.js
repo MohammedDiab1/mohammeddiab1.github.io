@@ -4,6 +4,21 @@ export const githubProfile = 'https://github.com/MohammedDiab1';
 
 export const repos = [
     {
+        // Private repository: no `url`, so the card shows no link to the code.
+        name: 'care-ward',
+        featured: true,
+        video: '/repos/care-ward.mp4',
+        videoLabel: 'The knowledge graph, and three bedside visits traced through it',
+        tagline: 'A humanoid at the hospital bedside that knows when not to act',
+        problem:
+            'A robot helping on a hospital ward must never guess: handing over the wrong item, or missing a sign it does not understand, can harm a patient.',
+        description:
+            'A simulated Unitree G1 reads the signs at a bed, interprets them against a healthcare knowledge graph and the care plan a clinician entered, and then fetches the item, refuses, or escalates to a person, with the reasons attached. It never diagnoses or prescribes. The video builds the graph, then follows three visits through it: one fetch, one refusal because of a contraindication, and one escalation for a symptom the graph cannot explain.',
+        robot: 'Unitree G1',
+        tags: ['Healthcare', 'Knowledge graph', 'OWL', 'ASP rules', 'Humanoid'],
+        updated: 'Dec 2026',
+    },
+    {
         name: 'finetune_vla',
         url: 'https://github.com/MohammedDiab1/finetune_vla',
         video: '/repos/finetune_vla.mp4',

@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaGithub, FaRobot, FaArrowRight } from 'react-icons/fa';
+import { FaGithub, FaRobot, FaArrowRight, FaLock } from 'react-icons/fa';
 import { repos, githubProfile } from '../data/openSource';
 import './OpenSource.css';
 
@@ -20,20 +20,22 @@ const OpenSource = () => (
                 The code behind the research, recently refreshed on GitHub. Each repository now
                 ships a simulation example in MuJoCo that runs from a fresh clone, with no ROS
                 or robot hardware needed, and checks its own result. Each card shows a recording
-                of that example and the problem the project was written to solve.
+                and the problem the project was written to solve. Work that is still private is
+                marked as such.
             </p>
 
             <div className="repo-grid">
                 {repos.map((repo, index) => (
                     <motion.article
                         key={repo.name}
-                        className="repo-card"
+                        className={`repo-card ${repo.featured ? 'repo-card-featured' : ''}`}
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5, delay: index * 0.08 }}
                     >
                         {repo.video && (
+                            <div className="repo-media">
                             <video
                                 className="repo-video"
                                 src={`${repo.video}#t=0.1`}
@@ -44,6 +46,8 @@ const OpenSource = () => (
                                 preload="metadata"
                                 aria-label={`Demo of ${repo.name}`}
                             />
+                            {repo.videoLabel && <p className="repo-video-label">{repo.videoLabel}</p>}
+                            </div>
                         )}
                         <div className="repo-body">
                             <div className="repo-header">
@@ -64,9 +68,13 @@ const OpenSource = () => (
                                     <span key={tag} className="repo-tag">{tag}</span>
                                 ))}
                             </div>
-                            <a className="repo-link" href={repo.url} target="_blank" rel="noopener noreferrer">
-                                <FaGithub /> View on GitHub <FaArrowRight />
-                            </a>
+                            {repo.url ? (
+                                <a className="repo-link" href={repo.url} target="_blank" rel="noopener noreferrer">
+                                    <FaGithub /> View on GitHub <FaArrowRight />
+                                </a>
+                            ) : (
+                                <span className="repo-private"><FaLock /> Private repository</span>
+                            )}
                         </div>
                     </motion.article>
                 ))}

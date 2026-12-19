@@ -174,3 +174,48 @@
 .opensource-more:hover svg {
     transform: translateX(4px);
 }
+
+.repo-media {
+    background: #0f172a;
+}
+
+.repo-video-label {
+    padding: 0.6rem 1rem;
+    font-size: 0.8rem;
+    color: #cbd5e1;
+    text-align: center;
+}
+
+.repo-private {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* A featured project spans the grid: video beside the text on wide screens. */
+.repo-card-featured {
+    grid-column: 1 / -1;
+}
+
+.repo-card-featured .repo-video {
+    aspect-ratio: 16 / 9;
+    background: #ffffff;
+}
+
+@media screen and (min-width: 1000px) {
+    .repo-card-featured {
+        display: grid;
+        grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+        align-items: stretch;
+    }
+
+    .repo-card-featured .repo-media {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}

@@ -3,6 +3,17 @@
 //   links: [{ label: 'Slides', url: 'https://…' }, { label: 'Video', url: 'https://…' }]
 export const talks = [
     {
+        type: 'Workshop organisation',
+        title: 'RobOntics — Workshop on Ontologies for Autonomous Robotics',
+        event: 'An international workshop series bringing together the robotics and ontology communities',
+        venue: 'RobOntics',
+        location: 'International series',
+        date: 'Ongoing',
+        summary:
+            'Co-organising the RobOntics workshop series, a venue for work on how ontologies and knowledge representation make autonomous robots more capable, explainable and interoperable.',
+        links: [],
+    },
+    {
         type: 'Keynote',
         title: 'From Knowledge to Collaboration: Exploring Ontologies in Automation Systems, and HRI',
         event: 'WORSA 2023 — Workshop on Ontologies for Robotics and Automation',
