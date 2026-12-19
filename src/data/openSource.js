@@ -6,9 +6,7 @@ export const repos = [
     {
         // Private work: no `url`, so the card shows no link to the code.
         name: 'RL dexterous grasp',
-        featured: true,
         video: '/repos/rl-grasp.mp4',
-        videoLabel: 'Scripted grasp first, then the learned policy on the full robot',
         tagline: 'A humanoid hand that learns to grasp, lift and hold',
         problem:
             'A scripted grasp on a three-fingered humanoid hand closes on an apple and then loses it on the lift, and a policy trained on a fixed base fails once the robot has to balance on its own legs.',
@@ -21,9 +19,7 @@ export const repos = [
     {
         // Private repository: no `url`, so the card shows no link to the code.
         name: 'care-ward',
-        featured: true,
         video: '/repos/care-ward.mp4',
-        videoLabel: 'The knowledge graph, and three bedside visits traced through it',
         tagline: 'A humanoid at the hospital bedside that knows when not to act',
         problem:
             'A robot helping on a hospital ward must never guess: handing over the wrong item, or missing a sign it does not understand, can harm a patient.',
