@@ -38,7 +38,7 @@ const Contact = () => {
                                 <div className="contact-text">
                                     <h4>Email</h4>
                                     <a href="mailto:m.diab.phd@gmail.com">m.diab.phd@gmail.com</a>
-                                    <a href="mailto:mohammed.diab@plymouth.ac.uk">mohammed.diab@plymouth.ac.uk</a>
+                                    <a href="mailto:mohammed.diab@upc.edu">mohammed.diab@upc.edu</a>
                                 </div>
                             </div>
                         </div>
