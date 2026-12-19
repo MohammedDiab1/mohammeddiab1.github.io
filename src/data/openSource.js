@@ -5,9 +5,9 @@ export const githubProfile = 'https://github.com/MohammedDiab1';
 // The themes the work falls under, in the order they are shown.
 export const categories = [
     {
-        id: 'knowledge',
-        title: 'Knowledge & Reasoning',
-        summary: 'Giving a robot a structured model of objects, tasks and failures, so it can decide what to do and explain why.',
+        id: 'autonomy',
+        title: 'Autonomy: Knowledge, Reasoning & Planning',
+        summary: 'Robots that decide for themselves what to do: a structured model of objects, tasks and failures, used to plan, to recover when things go wrong, and to know when to hand over to a person.',
     },
     {
         id: 'learning',
@@ -44,7 +44,7 @@ export const repos = [
     {
         // Private repository: no `url`, so the card shows no link to the code.
         name: 'care-ward',
-        category: 'knowledge',
+        category: 'autonomy',
         video: '/repos/care-ward.mp4',
         tagline: 'A humanoid at the hospital bedside that knows when not to act',
         problem:
@@ -85,7 +85,7 @@ export const repos = [
     },
     {
         name: 'PMK',
-        category: 'knowledge',
+        category: 'autonomy',
         url: 'https://github.com/MohammedDiab1/PMK',
         video: '/repos/PMK.mp4',
         tagline: 'Perception and Manipulation Knowledge',
@@ -99,7 +99,7 @@ export const repos = [
     },
     {
         name: 'Failure_ontology',
-        category: 'knowledge',
+        category: 'autonomy',
         url: 'https://github.com/MohammedDiab1/Failure_ontology',
         video: '/repos/Failure_ontology.mp4',
         tagline: 'What failed, why, and who reported it',
