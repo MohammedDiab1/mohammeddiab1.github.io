@@ -12,7 +12,12 @@ export const categories = [
     {
         id: 'learning',
         title: 'Robot Learning',
-        summary: 'Acquiring skills from data: reinforcement learning, fine-tuning foundation models, and learning from demonstration.',
+        summary: 'Acquiring skills from data: reinforcement learning and learning from demonstration.',
+    },
+    {
+        id: 'transfer',
+        title: 'Transfer Learning',
+        summary: 'Carrying what was learned in one setting over to another: a new robot, a new object, a new room, a similar task.',
     },
     {
         id: 'trust',
@@ -57,7 +62,7 @@ export const repos = [
     },
     {
         name: 'trust-transfer-g1',
-        category: 'trust',
+        category: 'transfer',
         url: 'https://github.com/MohammedDiab1/trust-transfer-g1',
         video: '/repos/trust-transfer.mp4',
         tagline: 'Reusing what a robot learned about a person in a similar task',
@@ -71,7 +76,7 @@ export const repos = [
     },
     {
         name: 'finetune_vla',
-        category: 'learning',
+        category: 'transfer',
         url: 'https://github.com/MohammedDiab1/finetune_vla',
         video: '/repos/finetune_vla.mp4',
         tagline: 'Fine-tune a robot foundation model on a new robot',
