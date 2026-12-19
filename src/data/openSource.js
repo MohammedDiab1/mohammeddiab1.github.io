@@ -30,6 +30,19 @@ export const repos = [
         updated: 'Dec 2026',
     },
     {
+        name: 'trust-transfer-g1',
+        url: 'https://github.com/MohammedDiab1/trust-transfer-g1',
+        video: '/repos/trust-transfer.mp4',
+        tagline: 'Reusing what a robot learned about a person in a similar task',
+        problem:
+            'A robot that has learned how one person wants something handed to them starts from nothing again when the object or the room changes, and the person has to go through the same uncomfortable trials twice.',
+        description:
+            'A G1 learns by trial and correction how a person wants a mug handed over. Given a cup in a different, cluttered kitchen, a distrust signal makes it look up its history with that person, measure how similar the two situations are in a knowledge graph, and reuse what earned trust before: two trials instead of six. Every carry path is checked geometrically first. Follows the idea of our 2024 paper on trust-related knowledge transfer; the person in the demo is simulated.',
+        robot: 'Unitree G1',
+        tags: ['Transfer', 'Trust', 'HRI', 'Knowledge graph', 'MuJoCo'],
+        updated: 'Dec 2026',
+    },
+    {
         name: 'finetune_vla',
         url: 'https://github.com/MohammedDiab1/finetune_vla',
         video: '/repos/finetune_vla.mp4',
