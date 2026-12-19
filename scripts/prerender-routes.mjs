@@ -17,6 +17,12 @@ const routes = [
       'Biography of Mohammed Diab, PhD: roboticist and AI researcher working on task and motion planning, knowledge representation for autonomous robots, human–robot interaction, and embodied AI. Known for PMK, SkillMaN, RECOVER, and IEEE ORA ontology standardisation.',
   },
   {
+    path: 'blog',
+    title: 'Blog — Mohammed Diab, PhD',
+    description:
+      'Blog posts by Mohammed Diab, PhD, on robotics, embodied AI, vision-language-action models, and neuro-symbolic reasoning.',
+  },
+  {
     path: 'cv',
     title: 'CV of Mohammed Diab, PhD — Principal Autonomy Engineer',
     description:

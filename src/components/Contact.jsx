@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaEnvelope, FaLinkedin, FaTwitter, FaGithub } from 'react-icons/fa';
+import { FaEnvelope, FaLinkedin, FaGithub, FaYoutube, FaMedium } from 'react-icons/fa';
 import './Contact.css';
 
 const Contact = () => {
@@ -44,9 +44,10 @@ const Contact = () => {
                         </div>
 
                         <div className="social-links">
-                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" className="social-icon"><FaGithub /></a>
+                            <a href="https://github.com/MohammedDiab1" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="GitHub" title="GitHub"><FaGithub /></a>
                             <a href="https://www.linkedin.com/in/mohammed-diab-5b8312152/" target="_blank" rel="noopener noreferrer" className="social-icon"><FaLinkedin /></a>
-                            <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" className="social-icon"><FaTwitter /></a>
+                            <a href="https://www.youtube.com/@mohammeddiab4017" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="YouTube" title="YouTube"><FaYoutube /></a>
+                            <a href="https://medium.com/@m.diab.phd" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Medium" title="Medium"><FaMedium /></a>
                         </div>
                     </motion.div>
 

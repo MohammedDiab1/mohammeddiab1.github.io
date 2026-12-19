@@ -1,0 +1,97 @@
+// Public robotics repositories highlighted on the home page.
+// `video` is a demo clip copied from the repository into public/repos/.
+export const githubProfile = 'https://github.com/MohammedDiab1';
+
+export const repos = [
+    {
+        name: 'finetune_vla',
+        url: 'https://github.com/MohammedDiab1/finetune_vla',
+        video: '/repos/finetune_vla.mp4',
+        tagline: 'Fine-tune a robot foundation model on a new robot',
+        problem:
+            'A pretrained robot policy stops working as soon as the robot or its setup changes.',
+        description:
+            'A pretrained policy picks up a box with a Franka Panda, fails when the same arm is mounted differently, and works again after fine-tuning on 200 demonstrations. Runs on a laptop in one command and compares three fine-tuning recipes.',
+        robot: 'Franka Panda',
+        tags: ['VLA', 'Fine-tuning', 'LoRA', 'MuJoCo'],
+        updated: 'Nov 2026',
+    },
+    {
+        name: 'PMK',
+        url: 'https://github.com/MohammedDiab1/PMK',
+        video: '/repos/PMK.mp4',
+        tagline: 'Perception and Manipulation Knowledge',
+        problem:
+            'A planner sees poses and labels, but not what an object is, how it can be grasped, or where it belongs.',
+        description:
+            'An ontology framework following IEEE 1872, with Prolog queries, that describes objects, robots and sensors. In the demo the robot asks the ontology which object to pick, at what height to grasp it and where to place it.',
+        robot: 'PAL TIAGo',
+        tags: ['Ontology', 'IEEE 1872', 'Prolog', 'MuJoCo'],
+        updated: 'Dec 2026',
+    },
+    {
+        name: 'Failure_ontology',
+        url: 'https://github.com/MohammedDiab1/Failure_ontology',
+        video: '/repos/Failure_ontology.mp4',
+        tagline: 'What failed, why, and who reported it',
+        problem:
+            'When a manipulation task fails, the robot knows that it failed but not why, so it cannot choose a recovery.',
+        description:
+            'An OWL ontology of geometric, hardware and software failures in planning and execution. The demo runs six box picks, five of which fail in different ways (no IK solution, collisions, slip, missed grasp), and interprets each one through the ontology.',
+        robot: 'UR5e + Robotiq 2F-85',
+        tags: ['Failure recovery', 'OWL', 'Planning', 'MuJoCo'],
+        updated: 'Dec 2026',
+    },
+    {
+        name: 'Trust-ontology',
+        url: 'https://github.com/MohammedDiab1/Trust-ontology',
+        video: '/repos/Trust-ontology.mp4',
+        tagline: 'A formal vocabulary for trust in HRI',
+        problem:
+            'A robot working with people has no formal way to judge whether a situation is risky or whether its behaviour builds or loses trust.',
+        description:
+            'An ontology of trust, risk, interaction and situation from the Personal Robotics Lab at Imperial College London. In the demo an arm hands a wineglass to a person under three conditions and queries the ontology to adapt how it behaves next.',
+        robot: 'Kinova Gen3 + Robotiq 2F-85',
+        tags: ['HRI', 'Trust', 'OWL', 'MuJoCo'],
+        updated: 'Dec 2026',
+    },
+    {
+        name: 'DynamicMovementPrimitives',
+        url: 'https://github.com/MohammedDiab1/DynamicMovementPrimitives',
+        video: '/repos/DynamicMovementPrimitives.mp4',
+        tagline: 'Learning from demonstration',
+        problem:
+            'A recorded arm motion only replays to the exact goal it was demonstrated for.',
+        description:
+            'Records a demonstrated arm motion, learns a Dynamic Movement Primitive from it and replays the motion towards a new goal. A ROS 1 package plus a standalone simulation of the same pipeline.',
+        robot: 'PAL TIAGo',
+        tags: ['Imitation learning', 'DMP', 'ROS', 'MuJoCo'],
+        updated: 'Dec 2026',
+    },
+    {
+        name: 'SensingNode',
+        url: 'https://github.com/MohammedDiab1/SensingNode',
+        video: '/repos/SensingNode.mp4',
+        tagline: 'Object poses from AR markers',
+        problem:
+            'A manipulation pipeline needs to know where each object is before it can plan a grasp.',
+        description:
+            'A ROS 1 node that locates objects in the workspace from AR markers and serves their poses to other nodes. The demo detects three cubes from a gripper camera, checks the poses against ground truth and picks one.',
+        robot: 'UFACTORY xArm7',
+        tags: ['Perception', 'AR markers', 'ROS', 'MuJoCo'],
+        updated: 'Dec 2026',
+    },
+    {
+        name: 'RFID-lib',
+        url: 'https://github.com/MohammedDiab1/RFID-lib',
+        video: '/repos/RFID-lib.mp4',
+        tagline: 'RFID tags as robot-readable object memory',
+        problem:
+            'Vision cannot always tell which object is which, or carry information that travels with the object.',
+        description:
+            'A C/C++ library and ROS 1 service node for a ThingMagic UHF RFID reader. In the demo an arm sweeps a simulated antenna over tagged objects, finds one by its EPC, then reads and writes the tag memory.',
+        robot: 'KUKA LBR iiwa 14',
+        tags: ['RFID', 'C/C++', 'ROS', 'MuJoCo'],
+        updated: 'Dec 2026',
+    },
+];

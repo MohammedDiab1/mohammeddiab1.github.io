@@ -30,6 +30,9 @@ const Navbar = () => {
     { name: 'Home', to: 'home' },
     { name: 'About', to: 'about' },
     { name: 'Projects', to: 'projects' },
+    { name: 'Code', to: 'code' },
+    { name: 'Videos', to: 'videos' },
+    { name: 'Talks', to: 'talks' },
     { name: 'Contact', to: 'contact' },
   ];
 
@@ -75,6 +78,11 @@ const Navbar = () => {
               )}
             </li>
           ))}
+          <li className="nav-item">
+            <RouterLink to="/blog" onClick={() => setIsOpen(false)}>
+              Blog
+            </RouterLink>
+          </li>
           <li className="nav-item">
             <RouterLink to="/bio" onClick={() => setIsOpen(false)}>
               Bio

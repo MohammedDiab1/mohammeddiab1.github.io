@@ -1,0 +1,176 @@
+.opensource-section {
+    background-color: var(--bg-secondary);
+    padding: 100px 0;
+}
+
+.opensource-intro {
+    max-width: 760px;
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.repo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.75rem;
+    margin-top: 3rem;
+}
+
+.repo-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+.repo-card:hover {
+    border-color: var(--accent-primary);
+    box-shadow: 0 20px 40px -15px rgba(37, 99, 235, 0.3);
+    transform: translateY(-6px);
+}
+
+.repo-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: #0f172a;
+}
+
+.repo-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 1.5rem 1.75rem 1.75rem;
+}
+
+.repo-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-primary);
+    margin-bottom: 0.15rem;
+}
+
+.repo-problem {
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 0.9rem;
+}
+
+.repo-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    color: var(--accent-primary);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.repo-link:hover {
+    color: var(--accent-secondary);
+}
+
+.repo-header {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+
+.repo-icon {
+    font-size: 1.3rem;
+    color: var(--text-primary);
+    flex-shrink: 0;
+}
+
+.repo-name {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--accent-primary);
+    overflow-wrap: anywhere;
+}
+
+.repo-updated {
+    margin-left: auto;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.repo-tagline {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--text-primary);
+    margin-bottom: 0.6rem;
+}
+
+.repo-desc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.65;
+    flex-grow: 1;
+}
+
+.repo-robot {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.repo-robot svg {
+    color: var(--accent-light);
+}
+
+.repo-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.repo-tag {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.7rem;
+    background: var(--bg-accent);
+    color: var(--accent-primary);
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.opensource-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 2.5rem;
+    color: var(--accent-primary);
+    font-weight: 600;
+}
+
+.opensource-more:hover {
+    color: var(--accent-secondary);
+}
+
+.opensource-more svg {
+    transition: transform 0.3s ease;
+}
+
+.opensource-more:hover svg {
+    transform: translateX(4px);
+}
