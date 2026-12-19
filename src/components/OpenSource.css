@@ -202,8 +202,9 @@
 }
 
 .repo-card-featured .repo-video {
-    aspect-ratio: 16 / 9;
-    background: #ffffff;
+    aspect-ratio: auto;
+    height: auto;
+    background: #0f172a;
 }
 
 @media screen and (min-width: 1000px) {

@@ -4,6 +4,21 @@ export const githubProfile = 'https://github.com/MohammedDiab1';
 
 export const repos = [
     {
+        // Private work: no `url`, so the card shows no link to the code.
+        name: 'RL dexterous grasp',
+        featured: true,
+        video: '/repos/rl-grasp.mp4',
+        videoLabel: 'Scripted grasp first, then the learned policy on the full robot',
+        tagline: 'A humanoid hand that learns to grasp, lift and hold',
+        problem:
+            'A scripted grasp on a three-fingered humanoid hand closes on an apple and then loses it on the lift, and a policy trained on a fixed base fails once the robot has to balance on its own legs.',
+        description:
+            'A grasp-and-lift policy for the Unitree G1 with the Dex3 hand, trained with PPO in MuJoCo on a laptop CPU. The policy moves the seven arm joints and one grip synergy, with the apple position, mass and friction randomised. It is trained first with the pelvis fixed, then fine-tuned on the full robot while a whole-body controller balances the legs. Most of the work was in the reward: success alone produced grasps nobody would want a robot to imitate. In a fresh evaluation of the current policy the apple was still held at the end in 50 of 50 runs.',
+        robot: 'Unitree G1 + Dex3 hand',
+        tags: ['Reinforcement learning', 'PPO', 'Dexterous manipulation', 'Humanoid', 'MuJoCo'],
+        updated: 'Dec 2026',
+    },
+    {
         // Private repository: no `url`, so the card shows no link to the code.
         name: 'care-ward',
         featured: true,
