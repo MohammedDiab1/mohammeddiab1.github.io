@@ -220,3 +220,49 @@
         justify-content: center;
     }
 }
+
+.repo-category-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+}
+
+.repo-category-nav a {
+    padding: 0.4rem 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    background: var(--bg-primary);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.repo-category-nav a:hover {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+
+.repo-category {
+    margin-top: 3.5rem;
+    scroll-margin-top: 100px;
+}
+
+.repo-category-title {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    padding-left: 0.9rem;
+    border-left: 4px solid var(--accent-primary);
+}
+
+.repo-category-summary {
+    max-width: 760px;
+    margin-top: 0.5rem;
+    color: var(--text-secondary);
+}
+
+.repo-category .repo-grid {
+    margin-top: 1.75rem;
+}

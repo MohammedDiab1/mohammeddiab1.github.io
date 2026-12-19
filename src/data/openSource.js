@@ -2,10 +2,35 @@
 // `video` is a demo clip copied from the repository into public/repos/.
 export const githubProfile = 'https://github.com/MohammedDiab1';
 
+// The themes the work falls under, in the order they are shown.
+export const categories = [
+    {
+        id: 'knowledge',
+        title: 'Knowledge & Reasoning',
+        summary: 'Giving a robot a structured model of objects, tasks and failures, so it can decide what to do and explain why.',
+    },
+    {
+        id: 'learning',
+        title: 'Robot Learning',
+        summary: 'Acquiring skills from data: reinforcement learning, fine-tuning foundation models, and learning from demonstration.',
+    },
+    {
+        id: 'trust',
+        title: 'Trust & Human–Robot Interaction',
+        summary: 'Robots that work alongside people: modelling trust and risk, and adapting behaviour to the person.',
+    },
+    {
+        id: 'perception',
+        title: 'Perception & Sensing',
+        summary: 'Finding and identifying the objects a robot has to act on.',
+    },
+];
+
 export const repos = [
     {
         // Private work: no `url`, so the card shows no link to the code.
         name: 'RL dexterous grasp',
+        category: 'learning',
         video: '/repos/rl-grasp.mp4',
         tagline: 'A humanoid hand that learns to grasp, lift and hold',
         problem:
@@ -19,6 +44,7 @@ export const repos = [
     {
         // Private repository: no `url`, so the card shows no link to the code.
         name: 'care-ward',
+        category: 'knowledge',
         video: '/repos/care-ward.mp4',
         tagline: 'A humanoid at the hospital bedside that knows when not to act',
         problem:
@@ -31,6 +57,7 @@ export const repos = [
     },
     {
         name: 'trust-transfer-g1',
+        category: 'trust',
         url: 'https://github.com/MohammedDiab1/trust-transfer-g1',
         video: '/repos/trust-transfer.mp4',
         tagline: 'Reusing what a robot learned about a person in a similar task',
@@ -44,6 +71,7 @@ export const repos = [
     },
     {
         name: 'finetune_vla',
+        category: 'learning',
         url: 'https://github.com/MohammedDiab1/finetune_vla',
         video: '/repos/finetune_vla.mp4',
         tagline: 'Fine-tune a robot foundation model on a new robot',
@@ -57,6 +85,7 @@ export const repos = [
     },
     {
         name: 'PMK',
+        category: 'knowledge',
         url: 'https://github.com/MohammedDiab1/PMK',
         video: '/repos/PMK.mp4',
         tagline: 'Perception and Manipulation Knowledge',
@@ -70,6 +99,7 @@ export const repos = [
     },
     {
         name: 'Failure_ontology',
+        category: 'knowledge',
         url: 'https://github.com/MohammedDiab1/Failure_ontology',
         video: '/repos/Failure_ontology.mp4',
         tagline: 'What failed, why, and who reported it',
@@ -83,6 +113,7 @@ export const repos = [
     },
     {
         name: 'Trust-ontology',
+        category: 'trust',
         url: 'https://github.com/MohammedDiab1/Trust-ontology',
         video: '/repos/Trust-ontology.mp4',
         tagline: 'A formal vocabulary for trust in HRI',
@@ -96,6 +127,7 @@ export const repos = [
     },
     {
         name: 'DynamicMovementPrimitives',
+        category: 'learning',
         url: 'https://github.com/MohammedDiab1/DynamicMovementPrimitives',
         video: '/repos/DynamicMovementPrimitives.mp4',
         tagline: 'Learning from demonstration',
@@ -109,6 +141,7 @@ export const repos = [
     },
     {
         name: 'SensingNode',
+        category: 'perception',
         url: 'https://github.com/MohammedDiab1/SensingNode',
         video: '/repos/SensingNode.mp4',
         tagline: 'Object poses from AR markers',
@@ -122,6 +155,7 @@ export const repos = [
     },
     {
         name: 'RFID-lib',
+        category: 'perception',
         url: 'https://github.com/MohammedDiab1/RFID-lib',
         video: '/repos/RFID-lib.mp4',
         tagline: 'RFID tags as robot-readable object memory',
