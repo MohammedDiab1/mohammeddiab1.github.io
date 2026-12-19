@@ -37,7 +37,7 @@ export const repos = [
         problem:
             'A robot that has learned how one person wants something handed to them starts from nothing again when the object or the room changes, and the person has to go through the same uncomfortable trials twice.',
         description:
-            'A G1 learns by trial and correction how a person wants a mug handed over. Given a cup in a different, cluttered kitchen, a distrust signal makes it look up its history with that person, measure how similar the two situations are in a knowledge graph, and reuse what earned trust before: two trials instead of six. Every carry path is checked geometrically first. Follows the idea of our 2024 paper on trust-related knowledge transfer; the person in the demo is simulated.',
+            'A G1 learns by trial and correction how a person wants a mug handed over. Given a cup in a different, cluttered kitchen, a distrust signal makes it look up its history with that person, measure how similar the two situations are in a knowledge graph, and reuse what earned trust before: two trials instead of six. Every carry path is checked geometrically first. The idea is inherited from our 2024 paper on trust-related knowledge transfer; the person in the demo is simulated.',
         robot: 'Unitree G1',
         tags: ['Transfer', 'Trust', 'HRI', 'Knowledge graph', 'MuJoCo'],
         updated: 'Dec 2026',
