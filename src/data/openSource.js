@@ -6,8 +6,8 @@ export const githubProfile = 'https://github.com/MohammedDiab1';
 export const categories = [
     {
         id: 'autonomy',
-        title: 'Autonomy: Knowledge, Reasoning & Planning',
-        summary: 'Robots that decide for themselves what to do: a structured model of objects, tasks and failures, used to plan, to recover when things go wrong, and to know when to hand over to a person.',
+        title: 'Neuro-Symbolic Autonomy',
+        summary: 'Robots that decide for themselves what to do. Symbolic knowledge (ontologies and rules about objects, tasks and failures) is used to plan, to recover when things go wrong, to know when to hand over to a person, and to constrain and check what learned models propose.',
     },
     {
         id: 'learning',
